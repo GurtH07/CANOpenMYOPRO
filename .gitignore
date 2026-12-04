@@ -1,0 +1,8 @@
+# ESP-IDF build artifacts and auto-downloaded managed components
+build/
+managed_components/
+
+# Editor / OS files
+.vscode/
+.DS_Store
+Thumbs.db
