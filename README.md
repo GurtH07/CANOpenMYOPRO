@@ -4,7 +4,7 @@ Interactive CANopen (CiA 301 / CiA 402) motor controller running on an **ESP32**
 
 ## Project Origin & Credits
 - **Project Scaffolding & CANopen/DS402 Client:** Based on the [ESP++ (`espp`)](https://github.com) CANopen component example (`espp::CanopenClient` and `espp::Ds402Drive`).
-- **ESP-IDF v6.1 TWAI Integration, Mechanical Scaling & Serial CLI:** Built with AI assistance (Google Gemini) for `esp_twai.h` and Maxon EPOS4 profile position/velocity control.
+- **ESP-IDF v6.1 TWAI Integration, Mechanical Scaling & Serial CLI:** Built with AI assistance (Google Gemini) for `esp_twai.h` and Maxon EPOS4 profile position/velocity control. (AI assistance also used in generation of README document)
 
 ---
 
